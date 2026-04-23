@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kazuno - Portfolio</title>
+  <meta name="description" content="Portfolio of Kazuno - Full Stack Developer specializing in modern web experiences" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ------- INTRO OVERLAY ============ -->
+<div id="intro" class="intro">
+  <div class="intro-burst" id="introBurst"></div>
+
+  <button class="intro-orb" id="introOrb" aria-label="Enter portfolio">
+
+    <!-- ORB BACKGROUND -->
+    <div class="orb">
+
+      <img src="Logo.png" class="intro-logo" alt="logo" />
+      <div class="orb-text">
+        <span class="orb-small">Click to enter</span>
+      </div>
+
+    </div>
+
+  </button>
+</div>
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner" id="navInner">
+      <a href="#hero" class="logo">
+        <span class="text-gradient">Kazuno</span><span class="muted">.dev</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Hire me <span class="dot"></span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#about">About →</a>
+      <a href="#projects">Projects →</a>
+      <a href="#skills">Skills →</a>
+      <a href="#contact">Contact →</a>
+      <a href="#contact" class="mobile-cta">Hire me</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+<section id="hero" class="hero">
+  <div class="mesh"></div>
+
+  <div class="container hero-grid">
+
+    <div class="hero-text reveal">
+      <span class="badge">✦ Full-Stack Developer</span>
+      <h1>Welcome, I'm <span class="text-gradient">Rezan</span></h1>
+      <p>A Software Engineering student focused on building full-stack applications, with interest in backend systems and AI-driven solutions.</p>
+      <p>The goal isnt being replaced by AI rather using it as a tool for a <span class="text-gradient">Better Future.</span></p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary magnetic">View my work ↓</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
+      </div>
+    </div>
+
+    <!-- FIXED STRUCTURE -->
+    <div class="hero-visual reveal">
+      <div class="profile-orb">
+        <img src="Profile.jpg" alt="Kazuno" class="profile-img">
+      </div>
+
+      <div class="float-tag tag-1">while(learning)</div>
+      <div class="float-tag tag-2">Beginner with Ambition</div>
+    </div>
+
+  </div> 
+
+  <div class="scroll-hint">SCROLL ↓</div>
+</section>
+
+        <!-- ABOUT SECTION -->
+<section id="about" class="section">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2>About <span class="text-gradient">Me</span></h2>
+    </div>
+
+    <div class="about-cards">
+      <div class="card reveal">
+        <h3>Who I Am: Rezan Shemsedin</h3>
+        <p>A Software Engineering student on Bachelor Degree Level. Passionate about full-stack development, blending frontend and backend to create scalable applications. Creative in a way I want to grow further each day.</p>
+      </div>
+
+      <div class="card reveal">
+        <h3>What I Love: My shear Enthusiasm</h3>
+        <p>I love crafting intelligent solutions using AI(not necesserily dependent) rather in exploring backend architecture, and creating smooth, responsive user experiences. Afterall making my client experience much more attracting.</p>
+      </div>
+
+      <div class="card reveal">
+        <h3>My Work Style</h3>
+        <p>I focus on clean, efficient code, problem-solving, and continuously learning new technologies to deliver high-quality software.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Featured <span class="text-gradient">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="tilt-card reveal">
+          <h3>LunaTrack</h3>
+          <p>LunaTrack is a web-based period and cycle tracking application designed to help users monitor irregular cycles, log symptoms, and better understand their body patterns over time. It provides a simple and supportive interface where users can track dates, view cycle history, and gain basic insights into their health.</p>
+          <div class="tags">
+  <span>HTML</span>
+  <span>CSS</span>
+  <span>JavaScript</span>
+  <span>PHP</span>
+  <span>MySQL</span>
+</div>
+        </div>
+        <div class="tilt-card reveal">
+          <h3>FocusPetal</h3>
+          <p>FocusPetal is a student productivity and mental wellness tracker that helps users manage tasks while also monitoring their emotional state. It combines to-do lists with mood tracking to promote balance between productivity and well-being, giving users a clearer view of their study habits and mental patterns.</p>
+          <div class="tags">
+  <span>HTML</span>
+  <span>CSS</span>
+  <span>JavaScript</span>
+  <span>PHP</span>
+  <span>MySQL</span>
+  <span>Dashboard</span>
+</div>
+        </div>
+        <div class="tilt-card reveal">
+          <h3>LevelUp Fitness</h3>
+          <p>LevelUp Fitness is a gamified workout tracking web application where users log exercises and earn experience points (XP) to level up. It transforms fitness into a progression-based journey, encouraging consistency and engagement through a simple leveling system.</p>
+          <div class="tags">
+  <span>HTML</span>
+  <span>CSS</span>
+  <span>JavaScript</span>
+  <span>PHP</span>
+  <span>MySQL</span>
+  <span>Gamification</span>
+</div>
+        </div>
+        <div class="tilt-card reveal">
+          <h3>SkyMood</h3>
+          <p>SkyMood is a dynamic weather web application that fetches real-time weather data using an external API. It displays current conditions and forecasts in a clean and visually appealing interface, helping users stay updated with environmental changes.</p>
+          <div class="tags">
+  <span>HTML</span>
+  <span>CSS</span>
+  <span>JavaScript</span>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+  <div class="container">
+    
+    <div class="section-head reveal">
+      <span class="eyebrow">Expertise</span>
+      <h2>My <span class="text-gradient">Skills</span></h2>
+      <p class="muted">Click cards to flip and see details</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- HTML -->
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="html-5-svgrepo-com.svg">
+            <p>HTML</p>
+          </div>
+          <div class="flip-back">
+            <h3>HTML</h3>
+            <p>
+              Building structured pages, organizing content clearly,
+              and designing user input systems.
+              <br><br>
+              👉 I'm drawn into shapeing how users interact with information. As imaginative I am, I would love to see the veiwer enjoing a structure
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="css3-svgrepo-com.svg">
+            <p>CSS</p>
+          </div>
+          <div class="flip-back">
+            <h3>CSS</h3>
+            <p>
+              Strong visual styling, layouts, and aesthetic UI design.
+              <br><br>
+              👉 I make apps feel alive and emotional. Based on the countless experiment.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="js-official-svgrepo-com.svg">
+            <p>JavaScript</p>
+          </div>
+          <div class="flip-back">
+            <h3>JavaScript</h3>
+            <p>
+              Handles interaction, logic, and dynamic behavior.
+              <br><br>
+              👉 I turn static pages into real systems. Why? cuz nothing beats an imaginative yet logical person.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Java -->
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="java-svgrepo-com.svg">
+            <p>Java</p>
+          </div>
+          <div class="flip-back">
+            <h3>Java</h3>
+            <p>
+              OOP thinking and structured problem-solving.
+              <br><br>
+              👉 I build strong logical discipline.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Git -->
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="git-merge-svgrepo-com.svg">
+            <p>Git</p>
+          </div>
+          <div class="flip-back">
+            <h3>Git</h3>
+            <p>
+              Version control and project tracking.
+              <br><br>
+              👉 I like to think like a real developer who ships work. As a studnet myself, I've way many things to learn. I will use every opportunity to <span class="text-gradient">Advance</span> and thats onc at a time.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's <span class="text-gradient">Connect</span></h2>
+      <p class="muted">Like what you seen so far, Go on and Let's connect.</p>
+    </div>
+
+<div class="contact-grid">
+
+  <!-- LEFT: FORM -->
+<form class="contact-form reveal" id="contactForm" method="POST" action="submit.php">
+  
+  <label>Name
+    <input type="text" name="name" required placeholder="Your name" />
+  </label>
+
+  <label>Email
+    <input type="email" name="email" required placeholder="your@email.com" />
+  </label>
+
+  <label>Message
+    <textarea name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+  </label>
+
+<button type="submit" id="submitBtn" class="btn btn-primary magnetic">
+  Send Message →
+</button>
+
+</form>
+
+  <!-- RIGHT: INFO -->
+  <div class="contact-info reveal">
+
+<div class="info-card">
+  <div class="icon-box">💁🏻‍♀️</div>
+  <div>
+    <h4>Name</h4>
+    <p>Rezan Shemsedin Nesibu</p>
+  </div>
+</div>
+
+<div class="info-card">
+  <div class="icon-box">📧</div>
+  <div>
+    <h4>Email</h4>
+    <p>KazunoKaisen@gmail.com</p>
+  </div>
+</div>
+
+<div class="info-card">
+  <div class="icon-box">📱</div>
+  <div>
+    <h4>Phone</h4>
+    <p>+251957565872</p>
+  </div>
+</div>
+
+<div class="info-card">
+  <div class="icon-box">✈️</div>
+  <div>
+    <h4>Telegram</h4>
+    <p>@kaz_uno</p>
+  </div>
+</div>
+
+<div class="info-card">
+  <div class="icon-box">💼</div>
+  <div>
+    <h4>LinkedIn</h4>
+    <p>KazunoDev</p>
+  </div>
+</div>
+
+<div class="info-card">
+  <div class="icon-box">📍</div>
+  <div>
+    <h4>Location</h4>
+    <p>Adama, Ethiopia</p>
+  </div>
+</div>
+  </div>
+
+</div>
+    </div>
+  </div>
+</section>
+  <footer class="footer">
+    <p>© 2026/2027 GC © 2018 EC Kazuno · Crafted with Intention .</p>
+  </footer>
+
+  <script src="logic.js"></script>
+
+<div id="successOverlay" class="success-overlay">
+  <div class="success-box">
+    <div class="checkmark"></div>
+    <h2>Message Sent</h2>
+    <p>Your idea has been sent successfully 🚀</p>
+  </div>
+</div>
+</body>
+</html>
